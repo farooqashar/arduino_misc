@@ -17,8 +17,7 @@ char request_buffer[IN_BUFFER_SIZE]; //char array buffer to hold HTTP request
 char response_buffer[OUT_BUFFER_SIZE]; //char array buffer to hold HTTP response
 char request_buffer2[1000];
 char response_buffer2[1000];
-char network[] = "Help";  //SSID for 6.08 Lab
-char password[] = "passwordhereiguess"; //Password for 6.08 Lab
+#include "secrets.h" //Wi-Fi network and password; copy secrets.example.h to secrets.h
 char city[] = "Cambridge";
 char state_geo[] = "Massachusetts";
 // char appid[] = "something";
@@ -60,7 +59,7 @@ void setup(){
   tft.setTextColor(TFT_GREEN, TFT_BLACK); //set color of font to green foreground, black background
   Serial.begin(115200); //begin serial comms
   delay(100); //wait a bit (100 ms)
-  WiFi.begin(network); //attempt to connect to wifi
+  WiFi.begin(network, password); //attempt to connect to wifi
   uint8_t count = 0; //count used for Wifi check times
   num_count = 0;
   Serial.print("Attempting to connect to ");
