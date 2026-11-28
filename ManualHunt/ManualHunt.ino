@@ -3,6 +3,7 @@
 #include<string.h>
 #include <TFT_eSPI.h> 
 #include <SPI.h>
+#include "secrets.h" //Wi-Fi network and password; copy secrets.example.h to secrets.h
 TFT_eSPI tft = TFT_eSPI();  
 
 int state1 = -1;

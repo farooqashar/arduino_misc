@@ -17,8 +17,7 @@ char request_buffer[IN_BUFFER_SIZE]; //char array buffer to hold HTTP request
 char response_buffer[OUT_BUFFER_SIZE]; //char array buffer to hold HTTP response
 char request_buffer2[1000];
 char response_buffer2[1000];
-char network[] = "Help";  //SSID for 6.08 Lab
-char password[] = "passwordhereiguess"; //Password for 6.08 Lab
+#include "secrets.h" //Wi-Fi network and password; copy secrets.example.h to secrets.h
 char city[] = "Cambridge";
 char state_geo[] = "Massachusetts";
 // char appid[] = "something";
