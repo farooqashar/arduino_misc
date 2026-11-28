@@ -59,7 +59,7 @@ void setup(){
   tft.setTextColor(TFT_GREEN, TFT_BLACK); //set color of font to green foreground, black background
   Serial.begin(115200); //begin serial comms
   delay(100); //wait a bit (100 ms)
-  WiFi.begin(network); //attempt to connect to wifi
+  WiFi.begin(network, password); //attempt to connect to wifi
   uint8_t count = 0; //count used for Wifi check times
   num_count = 0;
   Serial.print("Attempting to connect to ");
